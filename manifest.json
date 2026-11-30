@@ -1,0 +1,18 @@
+{
+  "name": "مصحف الحفظ والمراجعة",
+  "short_name": "مصحف الحفظ",
+  "description": "مصحف للحفظ والمراجعة بالتشغيل التراكمي (رايح جاي)",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0e1a18",
+  "theme_color": "#1e6f5c",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
